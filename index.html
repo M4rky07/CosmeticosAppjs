@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina das Mulheres</title>
+    <link rel="stylesheet" href="./assets/css/index.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body style="background-color:#ffc1d5;">
+<header>
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Cosmeticos</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./cesta.html">Cesta De Itens</a>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+<main style="padding-top: 80px;">
+    <div id="carouselExampleIndicators" class="carousel slide mx-auto" style="width: 80%;" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./assets/imagem/maquiagem1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/imagem/perfume_batom.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/imagem/shampoo.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!-- Cards serão inseridos aqui dinamicamente -->
+<div class="container mt-4" id="container-cards">
+  <div class="row" id="cards">
+
+    <!--Modal-->
+  <div class="modal fade" id="meuModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Título do Produto</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img id="modal-img" src="" class="img-fluid mb-3" alt="">
+        <p id="modal-texto"></p>
+        <p><strong id="modal-preco"></strong></p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button class="btn btn-primary">Confirmar Compra</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</main>
+<footer class="text-white text-center py-2 mt-3 " style="background-color: #ff17c1;">
+  <div class="container">
+  <p class="mb-0 fw-bold fs-6">Cosmeticos</p>
+  <div class="d-flex justify-content-center small">
+  <div class="me-3">
+    <a href="#" class="text-white text-decoration-none">Sobre Nós</a>
+  </div>
+  <div class="me-3">
+    <a href="#" class="text-white text-decoration-none">Contato</a>
+  </div>
+  <div>
+    <a href="#" class="text-white text-decoration-none">Política de Privacidade</a>
+  </div>
+  </div>
+</footer>
+  <script src="./src/index.js"></script>
+  <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

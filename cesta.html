@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Cosméticos</title>
+  <link rel="stylesheet" href="./assets/css/index.css">
+  <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body style="background-color:#ffc1d5;">
+<header>
+  <nav class="navbar navbar-expand-lg fixed-top bg-light">
+    <div class="container-fluid" style="background-color: #ff17c1;">
+      <a class="navbar-brand" href="#">Cosméticos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./cesta.html">Cesta De Itens</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="pt-5">
+  <div class="container">
+
+    <!-- Barra de busca -->
+    <div class="row mt-3">
+      <div class="col-12">
+        <input type="text" class="form-control" id="buscarCosmeticoInput" placeholder="Buscar cosmético">
+      </div>
+    </div>
+
+    <!-- Tabela + botão lado a lado -->
+    <div class="row mt-3">
+      <div class="col-10">
+        <!-- Tabela -->
+        <table class="table table-hover" id="tabelaCosmeticos">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Nome</th>
+              <th scope="col">Preço</th>
+              <th scope="col">Descrição</th>
+            </tr>
+          </thead>
+          <tbody id="tabelaCosmeticosTbody"></tbody>
+        </table>
+      </div>
+      <div class="col-2 d-flex align-items-start justify-content-center">
+        <!-- Botão de Adicionar -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalCadastrarCosmetico">
+          +
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="modalCadastrarCosmetico" tabindex="-1" aria-labelledby="modalCadastrarCosmeticoLabel">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="modalCadastrarCosmeticoLabel">Cadastrar Cosmético</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <form id="formCadastrarCosmetico">
+            <div class="modal-body">
+
+              <!-- Nome -->
+              <div class="mb-3">
+                <label for="cosmeticoNome" class="form-label">Nome</label>
+                <input type="text" class="form-control" id="cosmeticoNome" name="nome" placeholder="Nome do cosmético">
+              </div>
+              <!-- Preço -->
+              <div class="mb-3">
+                <label for="cosmeticoPreco" class="form-label">Preço</label>
+                <input type="text" class="form-control" id="cosmeticoPreco" name="preco" placeholder="Preço">
+              </div>
+              <!-- Descrição -->
+              <div class="mb-3">
+                <label for="cosmeticoDescricao" class="form-label">Descrição</label>
+                <input type="text" class="form-control" id="cosmeticoDescricao" name="descricao" placeholder="Descrição">
+              </div>
+
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+              <button type="submit" class="btn btn-primary">Salvar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="text-white text-center py-2 mt-3" style="background-color: #ff17c1;">
+  <div class="container">
+    <p class="mb-0 fw-bold fs-6">Cosméticos</p>
+    <div class="d-flex justify-content-center small">
+      <div class="me-3">
+        <a href="#" class="text-white text-decoration-none">Sobre Nós</a>
+      </div>
+      <div class="me-3">
+        <a href="#" class="text-white text-decoration-none">Contato</a>
+      </div>
+      <div>
+        <a href="#" class="text-white text-decoration-none">Política de Privacidade</a>
+      </div>
+    </div>
+  </div>
+</footer> 
+<script src="./src/cesta.js"></script>
+<script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
